@@ -8,6 +8,7 @@ For example, see:
 
 * Working: https://github.com/itchychips/erlang-tips/tree/main/examples/cowboy_spike
 * Broken: https://github.com/itchychips/erlang-tips/tree/main/examples/cowboy_spike_broken
+* Diff: https://github.com/itchychips/erlang-tips/tree/main/examples/cowboy_spike.diff
 
 Can't start something large like cowboy?  Let's say this is your start method, as you probably got from its User's Guide:
 
