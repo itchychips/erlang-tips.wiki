@@ -4,6 +4,11 @@ In no particular order (yet).
 
 ## Cowboy doesn't start
 
+For example, see:
+
+* Working: https://github.com/itchychips/erlang-tips/tree/main/examples/cowboy_spike
+* Broken: https://github.com/itchychips/erlang-tips/tree/main/examples/cowboy_spike_broken
+
 Can't start something large like cowboy?  Let's say this is your start method, as you probably got from its User's Guide:
 
     start(_StartType, _StartArgs) ->
