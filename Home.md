@@ -40,3 +40,5 @@ Start (e.g. `rebar3 shell`) and navigate to the endpoint (http://localhost:8081)
 ## Learn how gen_server works
 
 Just do it.  It's the crux of how pretty much everything in the erlang ecosystem will act when you're serving any sort of request.  You can be forgiven for ignoring gen_statem and gen_event until you really need it, but gen_server is a must.
+
+See https://github.com/itchychips/erlang-tips/tree/main/examples/stack_server if you want a half-baked example of the behavior of the server.
