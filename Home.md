@@ -35,4 +35,4 @@ Change it to this:
         ),
         cowboy_spike_sup:start_link().
 
-Then navigate to the endpoint.
+Start (e.g. `rebar3 shell`) and navigate to the endpoint (http://localhost:8081).
