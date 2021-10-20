@@ -1,0 +1,32 @@
+# Erlang tips
+
+In no particular order (yet).
+
+## Cowboy doesn't start
+
+Can't start something large like cowboy?  Let's say this is your start method, as you probably got from its User's Guide:
+
+    start(_StartType, _StartArgs) ->
+        Dispatch = cowboy_router:compile([
+            {'_', [{"/", hello_handler, []}]}
+        ]),
+        {ok, _} = cowboy:start_clear(http,
+            [{port, 8081}],
+            #{env => #{dispatch => Dispatch}}
+        ),
+        cowboy_spike_sup:start_link().
+
+Change it to this:
+
+    start(_StartType, _StartArgs) ->
+        application:ensure_all_started(cowboy), % ADD THIS
+        Dispatch = cowboy_router:compile([
+            {'_', [{"/", hello_handler, []}]}
+        ]),
+        {ok, _} = cowboy:start_clear(http,
+            [{port, 8081}],
+            #{env => #{dispatch => Dispatch}}
+        ),
+        cowboy_spike_sup:start_link().
+
+Then navigate to the endpoint.
